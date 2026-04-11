@@ -1,0 +1,22 @@
+Allowance			Grades				Employee		Periodicity	Taxable ?		Confirmation Required	Is fractionate Available	Is Dependence on Attendance		Flat Amount	% of Basic		% of Gross		Minimum		Maximum
+Office Club Donation		A001,B001,C001,E001,D001,	All Employee	Once-off 		Yes 		Yes			No			No				1000		N\A		N\A		N\A		N\A
+	
+
+Monthly Uniform Washing	B001,C001,E001,D001,				Monthly 		No 		Yes			No			No				200		N\A		N\A		N\A		N\A
+	
+	EXCEPTION	N\A				RD10004xy	Monthly 		No 		Yes			No			No				20		N\A		N\A		N\A		N\A
+		
+	Not Applicable 	N\A				RD10007xy	Monthly 		No 		N\A			N\A			N\A				N\A		N\A		N\A		N\A		N\A
+
+
+Monthly Uniform Washing	A001,						Monthly 		Yes		Yes			No			No				N\A		N\A		3%		200		300
+
+	EXCEPTION	N\A				RD10003xy	Monthly 		Yes		Yes			No			No				100		N\A		N\A		N\A		N\A
+	
+	Not Applicable	N\A				RD10000xy	Monthly 		Yes		Yes			No			No				N\A		N\A		N\A		N\A		N\A
+
+
+Advance Salary		A001,B001,C001,D001,				Individual 		No 		Yes			No			No				N\A		N\A		N\A		N\A		N\A
+ 
+	INDIVIDUAL							Individual 		No 		Yes			No			No				1000		N\A		N\A		N\A		N\A	
+	

@@ -1,0 +1,37 @@
+Allowance			Grades				Employee		Periodicity	Taxable ?		Confirmation Required	Is fractionate Available	Is Dependence on Attendance		Flat Amount	% of Basic		% of Gross		Minimum		Maximum
+	
+House Rent Allowance	C001,E001,D001,			N\A		Monthly 		Yes 		No			Yes				No			N\A		70		N\A		N\A		N\A
+
+	Exception		N\A				RD10023xy	Monthly		Yes 		No			Yes				No			1000		N\A		N\A		N\A		N\A
+							RD10024xy	Monthly		Yes 		No			Yes				No			1000		N\A		N\A		N\A		N\A
+							RD10025xy	Monthly		Yes 		No			Yes				No			1000		N\A		N\A		N\A		N\A
+
+	Not Applicable	N\A				RD10029xy	N\A		N\A		N\A			N\A				N\A			N\A		N\A		N\A		N\A		N\A
+
+	
+House Rent Allowance	A001,				N\A		Monthly 		No 		Yes			No				No			N\A		65		N\A		N\A		N\A
+
+	Exception		N\A				RD10000xy	Monthly 		No 		Yes			No				No			11111		N\A		N\A		N\A		N\A
+	
+	Not Applicable	N\A				RD10002xy	N\A		N\A		N\A			N\A				N\A			N\A		N\A		N\A		N\A		N\A
+	
+
+House Rent Allowance	B001,				N\A		Monthly 		No 		Yes			No				No			12000		N\A		N\A		N\A		N\A
+
+		
+Children Allowances		A001,B001,C001,E001,D001,	N\A		Individual	 	No 		Yes			Yes				No			1000		N\A		N\A		N\A		N\A
+
+	Individual	N/A					RD10003xy	Individual	 	No 		Yes			Yes				No			1111		N\A		N\A		N\A		N\A
+
+	
+Transport Allowances	A001,B001,C001,E001,D001,	N\A		Monthly 		Yes 		No			No				No			3000		N\A		N\A		N\A		N\A
+
+		
+Medical Allowance		A001,B001,C001,E001,D001,	N\A		Monthly 		No 		No			Yes				No			N/A		N\A		10%		500		800
+
+	Exception	N\A					RD10029xy	Monthly		No		No			Yes				No			1000		N\A		N\A		N\A		N\A
+
+	Not Applicable					RD10028xy	N\A		N\A		N\A			N\A				N\A			N\A		N\A		N\A		N\A		N\A	
+
+	
+Monthly Performance	A001,B001,C001,E001,D001,	N\A		Once-off 		No		No			No				Yes			1000		N\A		N\A		N\A		N\A

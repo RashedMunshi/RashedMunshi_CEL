@@ -1,0 +1,8 @@
+Roster 				ShiftName(Short)
+Counter_Clock_1			A	
+Counter_Clock_1			B	
+Counter_Clock_1			C	
+Double_Shift_1			D1	
+Double_Shift_1			D2	
+Double_Shift_2			D3	
+Double_Shift_2			D4

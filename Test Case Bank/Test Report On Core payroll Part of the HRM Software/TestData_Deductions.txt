@@ -1,0 +1,6 @@
+Code	Name	
+001	Advance Salary			
+		
+002	Monthly Uniform Washing
+
+003	Office Club Donation

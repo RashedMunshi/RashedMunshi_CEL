@@ -1,0 +1,6 @@
+Code	Name
+001	House Rent Allowance
+002	Transport Allowances
+003	Medical Allowance
+004	Children Allowances
+005	Monthly Performance

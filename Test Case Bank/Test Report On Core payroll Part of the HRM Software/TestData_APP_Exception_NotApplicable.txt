@@ -1,0 +1,31 @@
+Test Chemeistry: 
+Allowance: Medical Allowance
+Periodicity: Monthly-Grade-Wise
+No Confirmation Needed
+10% of Basic will be the Allowance
+Applicable Grades: A001R, B001R, C001R, D001R, E001R
+Minimum Amount: 500
+Maximum Amount: 800
+	
+		
+	
+Exception
+
+Emp ID		Name				Given Amount	Expected Amount	System derived Amount
+RD10000xy	Md. Sumon Mia				666		666		666	
+RD10001xy	Pranotosh Mistri				888		800		800
+RD10002xy	Md. Hydar Howlader			888		800		800
+RD10004xy	Md. Mostafizur Rahman			333		500		500
+RD10005xy	Shahadat					444		500		500
+RD10006xy	Sookat Chandra Debnath			777		777		777
+RD10007xy	Arpon Rudra				999		800		800
+
+
+
+Not Applicable
+
+Emp ID		Name			Given Amount		Expected Amount		System derived Amount	
+RD10003xy	Md. Manik			N\A		n\A				N\A
+
+
+

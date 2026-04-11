@@ -1,0 +1,33 @@
+
+Roster Name: General 1
+Type: Fixed
+Initial Shift: E1
+SaturdayShift: E1
+Sunday Shift: E1
+Monday Shift: E1
+Tuesday Shift: E1
+Wednesday Shift: E1
+Thursday Shift: E1
+Friday Shift: E1
+Weekly Holiday 1 :Saturday
+Weekly Holiday 2 :Friday
+
+
+
+	State 						EmployeeID			InTime			OutTime
+
+	Present
+	absent 
+	late
+	early
+	late
+	early late
+	weekly holiday
+ 	Late present
+	Holiday present
+	OT  ( 1, 2 , 3, 4, 0 15 hour)
+	In OT
+	Late Absent
+ 	Weekly holiday OT
+ 	National Holiday OT
+			

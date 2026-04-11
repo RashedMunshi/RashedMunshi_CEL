@@ -1,0 +1,13 @@
+Roster General 1:
+
+Employee No		Employee Name		Work Plan Group
+RD10002xy		Md. Hydar Howlader	General 1
+RD10003xy		Md. Manik		General 1
+
+
+
+
+Roster Counter Clock:
+Employee No	Employee Name		Work Plan Group
+RD10000xy	Md. Sumon Mia		Counter Clock
+RD10001xy	Pranotosh Mistri	Counter Clock
